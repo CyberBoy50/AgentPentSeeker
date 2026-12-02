@@ -1,0 +1,1 @@
+{"allowed_cidrs":["192.168.10.0/24"],"allowed_hosts":["127.0.0.1","localhost","app.lab.example.com","*.staging.example.com"],"notes":"Example only. List ONLY hosts/CIDRs you own or have written permission to test. CIDRs larger than a /24 are refused (PA-103)."}
